@@ -1,0 +1,618 @@
+Treatment	Fish	Sex
+EE2 10 ng/L	1_1	F
+EE2 10 ng/L	1_10	F
+EE2 10 ng/L	1_11	F
+EE2 10 ng/L	1_13	F
+EE2 10 ng/L	1_14	F
+EE2 10 ng/L	1_15	F
+EE2 10 ng/L	1_16	F
+EE2 10 ng/L	1_19	F
+EE2 10 ng/L	1_2	F
+EE2 10 ng/L	1_21	F
+EE2 10 ng/L	1_23	F
+EE2 10 ng/L	1_24	F
+EE2 10 ng/L	1_25	F
+EE2 10 ng/L	1_26	F
+EE2 10 ng/L	1_27	F
+EE2 10 ng/L	1_28	F
+EE2 10 ng/L	1_29	F
+EE2 10 ng/L	1_3	F
+EE2 10 ng/L	1_30	F
+EE2 10 ng/L	1_31	F
+EE2 10 ng/L	1_32	F
+EE2 10 ng/L	1_35	F
+EE2 10 ng/L	1_4	F
+EE2 10 ng/L	1_5	F
+EE2 10 ng/L	1_6	F
+EE2 10 ng/L	1_7	F
+EE2 10 ng/L	1_9	F
+ATR 100 ug/L	10_1	F
+ATR 100 ug/L	10_10	M
+ATR 100 ug/L	10_12	F
+ATR 100 ug/L	10_13	F
+ATR 100 ug/L	10_14	F
+ATR 100 ug/L	10_16	F
+ATR 100 ug/L	10_19	M
+ATR 100 ug/L	10_2	M
+ATR 100 ug/L	10_21	M
+ATR 100 ug/L	10_22	F
+ATR 100 ug/L	10_23	M
+ATR 100 ug/L	10_27	F
+ATR 100 ug/L	10_28	M
+ATR 100 ug/L	10_29	M
+ATR 100 ug/L	10_3	M
+ATR 100 ug/L	10_31	M
+ATR 100 ug/L	10_32	M
+ATR 100 ug/L	10_33	M
+ATR 100 ug/L	10_34	M
+ATR 100 ug/L	10_35	M
+ATR 100 ug/L	10_4	F
+ATR 100 ug/L	10_5	M
+ATR 100 ug/L	10_6	F
+ATR 100 ug/L	10_7	M
+ATR 100 ug/L	10_9	M
+EE2 10 ng/L	11_1	F
+EE2 10 ng/L	11_10	F
+EE2 10 ng/L	11_17	F
+EE2 10 ng/L	11_2	F
+EE2 10 ng/L	11_21	F
+EE2 10 ng/L	11_22	F
+EE2 10 ng/L	11_23	F
+EE2 10 ng/L	11_25	F
+EE2 10 ng/L	11_27	F
+EE2 10 ng/L	11_28	F
+EE2 10 ng/L	11_29	F
+EE2 10 ng/L	11_3	F
+EE2 10 ng/L	11_30	F
+EE2 10 ng/L	11_32	F
+EE2 10 ng/L	11_33	F
+EE2 10 ng/L	11_34	F
+EE2 10 ng/L	11_35	F
+EE2 10 ng/L	11_4	F
+EE2 10 ng/L	11_5	F
+EE2 10 ng/L	11_6	F
+ATR 1 ug/L	12_1	F
+ATR 1 ug/L	12_12	M
+ATR 1 ug/L	12_13	M
+ATR 1 ug/L	12_14	M
+ATR 1 ug/L	12_15	M
+ATR 1 ug/L	12_17	M
+ATR 1 ug/L	12_18	F
+ATR 1 ug/L	12_2	M
+ATR 1 ug/L	12_20	M
+ATR 1 ug/L	12_21	M
+ATR 1 ug/L	12_22	F
+ATR 1 ug/L	12_23	M
+ATR 1 ug/L	12_24	F
+ATR 1 ug/L	12_25	M
+ATR 1 ug/L	12_26	F
+ATR 1 ug/L	12_27	F
+ATR 1 ug/L	12_28	M
+ATR 1 ug/L	12_29	F
+ATR 1 ug/L	12_3	M
+ATR 1 ug/L	12_30	F
+ATR 1 ug/L	12_31	F
+ATR 1 ug/L	12_32	M
+ATR 1 ug/L	12_33	M
+ATR 1 ug/L	12_34	M
+ATR 1 ug/L	12_4	M
+ATR 1 ug/L	12_5	M
+ATR 1 ug/L	12_8	F
+ATR 1 ug/L	12_9	M
+EE2 1 ng/L	13_1	F
+EE2 1 ng/L	13_10	F
+EE2 1 ng/L	13_11	M
+EE2 1 ng/L	13_13	M
+EE2 1 ng/L	13_18	M
+EE2 1 ng/L	13_19	F
+EE2 1 ng/L	13_2	M
+EE2 1 ng/L	13_21	M
+EE2 1 ng/L	13_22	F
+EE2 1 ng/L	13_23	M
+EE2 1 ng/L	13_24	F
+EE2 1 ng/L	13_25	M
+EE2 1 ng/L	13_26	M
+EE2 1 ng/L	13_28	M
+EE2 1 ng/L	13_29	M
+EE2 1 ng/L	13_3	M
+EE2 1 ng/L	13_30	F
+EE2 1 ng/L	13_31	M
+EE2 1 ng/L	13_32	M
+EE2 1 ng/L	13_33	M
+EE2 1 ng/L	13_34	M
+EE2 1 ng/L	13_35	M
+EE2 1 ng/L	13_4	M
+EE2 1 ng/L	13_5	M
+EE2 1 ng/L	13_7	M
+EE2 1 ng/L	13_8	M
+ATR 1 ug/L	14_1	M
+ATR 1 ug/L	14_13	F
+ATR 1 ug/L	14_15	M
+ATR 1 ug/L	14_16	F
+ATR 1 ug/L	14_17	F
+ATR 1 ug/L	14_2	M
+ATR 1 ug/L	14_21	F
+ATR 1 ug/L	14_22	F
+ATR 1 ug/L	14_23	M
+ATR 1 ug/L	14_24	F
+ATR 1 ug/L	14_25	F
+ATR 1 ug/L	14_26	F
+ATR 1 ug/L	14_27	M
+ATR 1 ug/L	14_28	F
+ATR 1 ug/L	14_29	M
+ATR 1 ug/L	14_3	F
+ATR 1 ug/L	14_30	M
+ATR 1 ug/L	14_31	M
+ATR 1 ug/L	14_32	M
+ATR 1 ug/L	14_33	F
+ATR 1 ug/L	14_34	M
+ATR 1 ug/L	14_35	F
+ATR 1 ug/L	14_4	M
+ATR 1 ug/L	14_5	F
+ATR 1 ug/L	14_7	M
+ATR 1 ug/L	14_8	M
+ATR 1 ug/L	14_9	F
+Solvent Control	15_1	F
+Solvent Control	15_10	M
+Solvent Control	15_11	F
+Solvent Control	15_16	M
+Solvent Control	15_17	M
+Solvent Control	15_19	M
+Solvent Control	15_2	F
+Solvent Control	15_22	F
+Solvent Control	15_23	F
+Solvent Control	15_24	F
+Solvent Control	15_25	M
+Solvent Control	15_26	F
+Solvent Control	15_27	M
+Solvent Control	15_28	M
+Solvent Control	15_29	F
+Solvent Control	15_3	F
+Solvent Control	15_30	F
+Solvent Control	15_31	F
+Solvent Control	15_32	F
+Solvent Control	15_33	F
+Solvent Control	15_34	F
+Solvent Control	15_35	F
+Solvent Control	15_4	M
+Solvent Control	15_5	F
+Solvent Control	15_7	M
+Solvent Control	15_8	M
+ATR 10 ug/L	16_1	M
+ATR 10 ug/L	16_12	M
+ATR 10 ug/L	16_14	F
+ATR 10 ug/L	16_16	M
+ATR 10 ug/L	16_17	M
+ATR 10 ug/L	16_2	M
+ATR 10 ug/L	16_21	F
+ATR 10 ug/L	16_22	M
+ATR 10 ug/L	16_23	M
+ATR 10 ug/L	16_24	M
+ATR 10 ug/L	16_27	M
+ATR 10 ug/L	16_28	F
+ATR 10 ug/L	16_29	M
+ATR 10 ug/L	16_3	F
+ATR 10 ug/L	16_30	F
+ATR 10 ug/L	16_31	F
+ATR 10 ug/L	16_32	F
+ATR 10 ug/L	16_33	M
+ATR 10 ug/L	16_34	M
+ATR 10 ug/L	16_35	M
+ATR 10 ug/L	16_4	F
+ATR 10 ug/L	16_5	M
+ATR 10 ug/L	16_6	M
+ATR 10 ug/L	16_8	F
+ATR 10 ug/L	16_9	M
+ATR 100 ug/L	17_1	M
+ATR 100 ug/L	17_10	M
+ATR 100 ug/L	17_11	F
+ATR 100 ug/L	17_12	M
+ATR 100 ug/L	17_13	M
+ATR 100 ug/L	17_17	M
+ATR 100 ug/L	17_19	M
+ATR 100 ug/L	17_2	F
+ATR 100 ug/L	17_20	F
+ATR 100 ug/L	17_21	F
+ATR 100 ug/L	17_22	F
+ATR 100 ug/L	17_23	M
+ATR 100 ug/L	17_24	F
+ATR 100 ug/L	17_25	F
+ATR 100 ug/L	17_26	M
+ATR 100 ug/L	17_27	F
+ATR 100 ug/L	17_28	M
+ATR 100 ug/L	17_29	F
+ATR 100 ug/L	17_3	F
+ATR 100 ug/L	17_30	F
+ATR 100 ug/L	17_31	F
+ATR 100 ug/L	17_32	M
+ATR 100 ug/L	17_33	M
+ATR 100 ug/L	17_34	F
+ATR 100 ug/L	17_35	M
+ATR 100 ug/L	17_4	M
+ATR 100 ug/L	17_5	F
+ATR 100 ug/L	17_7	F
+ATR 100 ug/L	17_8	F
+EE2 10 ng/L	18_1	F
+EE2 10 ng/L	18_11	F
+EE2 10 ng/L	18_13	F
+EE2 10 ng/L	18_19	F
+EE2 10 ng/L	18_2	F
+EE2 10 ng/L	18_22	F
+EE2 10 ng/L	18_23	F
+EE2 10 ng/L	18_24	F
+EE2 10 ng/L	18_25	F
+EE2 10 ng/L	18_26	F
+EE2 10 ng/L	18_27	F
+EE2 10 ng/L	18_28	F
+EE2 10 ng/L	18_29	F
+EE2 10 ng/L	18_3	F
+EE2 10 ng/L	18_30	F
+EE2 10 ng/L	18_31	F
+EE2 10 ng/L	18_32	F
+EE2 10 ng/L	18_33	F
+EE2 10 ng/L	18_34	F
+EE2 10 ng/L	18_35	F
+EE2 10 ng/L	18_4	F
+EE2 10 ng/L	18_5	F
+EE2 10 ng/L	18_9	F
+ATR 1 ug/L	19_1	F
+ATR 1 ug/L	19_10	F
+ATR 1 ug/L	19_12	M
+ATR 1 ug/L	19_13	M
+ATR 1 ug/L	19_16	M
+ATR 1 ug/L	19_17	F
+ATR 1 ug/L	19_18	M
+ATR 1 ug/L	19_19	M
+ATR 1 ug/L	19_2	M
+ATR 1 ug/L	19_21	M
+ATR 1 ug/L	19_22	F
+ATR 1 ug/L	19_23	F
+ATR 1 ug/L	19_24	F
+ATR 1 ug/L	19_25	M
+ATR 1 ug/L	19_27	F
+ATR 1 ug/L	19_28	M
+ATR 1 ug/L	19_29	M
+ATR 1 ug/L	19_3	F
+ATR 1 ug/L	19_32	F
+ATR 1 ug/L	19_33	F
+ATR 1 ug/L	19_34	M
+ATR 1 ug/L	19_4	M
+ATR 1 ug/L	19_5	F
+ATR 1 ug/L	19_7	M
+ATR 1 ug/L	19_8	M
+Solvent Control	2_1	M
+Solvent Control	2_10	F
+Solvent Control	2_11	F
+Solvent Control	2_13	M
+Solvent Control	2_14	M
+Solvent Control	2_15	F
+Solvent Control	2_16	M
+Solvent Control	2_17	M
+Solvent Control	2_19	F
+Solvent Control	2_2	M
+Solvent Control	2_20	M
+Solvent Control	2_22	M
+Solvent Control	2_23	M
+Solvent Control	2_24	M
+Solvent Control	2_25	M
+Solvent Control	2_26	F
+Solvent Control	2_27	F
+Solvent Control	2_28	F
+Solvent Control	2_29	F
+Solvent Control	2_3	M
+Solvent Control	2_30	M
+Solvent Control	2_31	M
+Solvent Control	2_32	M
+Solvent Control	2_33	M
+Solvent Control	2_34	F
+Solvent Control	2_35	M
+Solvent Control	2_4	F
+Solvent Control	2_5	M
+Solvent Control	2_9	M
+Solvent Control	20_1	F
+Solvent Control	20_12	M
+Solvent Control	20_14	M
+Solvent Control	20_15	M
+Solvent Control	20_17	F
+Solvent Control	20_2	F
+Solvent Control	20_21	M
+Solvent Control	20_22	M
+Solvent Control	20_23	M
+Solvent Control	20_24	M
+Solvent Control	20_26	F
+Solvent Control	20_27	F
+Solvent Control	20_28	F
+Solvent Control	20_29	F
+Solvent Control	20_3	M
+Solvent Control	20_30	M
+Solvent Control	20_31	M
+Solvent Control	20_32	M
+Solvent Control	20_33	F
+Solvent Control	20_34	F
+Solvent Control	20_35	F
+Solvent Control	20_4	F
+Solvent Control	20_5	F
+Solvent Control	20_8	M
+Solvent Control	20_9	F
+ATR 10 ug/L	21_1	M
+ATR 10 ug/L	21_10	M
+ATR 10 ug/L	21_11	M
+ATR 10 ug/L	21_12	M
+ATR 10 ug/L	21_15	F
+ATR 10 ug/L	21_16	F
+ATR 10 ug/L	21_17	M
+ATR 10 ug/L	21_19	F
+ATR 10 ug/L	21_2	M
+ATR 10 ug/L	21_21	F
+ATR 10 ug/L	21_22	M
+ATR 10 ug/L	21_23	M
+ATR 10 ug/L	21_24	M
+ATR 10 ug/L	21_25	F
+ATR 10 ug/L	21_26	M
+ATR 10 ug/L	21_27	F
+ATR 10 ug/L	21_28	F
+ATR 10 ug/L	21_3	M
+ATR 10 ug/L	21_30	F
+ATR 10 ug/L	21_31	F
+ATR 10 ug/L	21_33	F
+ATR 10 ug/L	21_34	M
+ATR 10 ug/L	21_35	F
+ATR 10 ug/L	21_4	M
+ATR 10 ug/L	21_5	F
+ATR 10 ug/L	21_6	M
+ATR 10 ug/L	21_7	F
+ATR 10 ug/L	21_9	M
+ATR 100 ug/L	22_1	M
+ATR 100 ug/L	22_12	M
+ATR 100 ug/L	22_14	M
+ATR 100 ug/L	22_15	F
+ATR 100 ug/L	22_16	F
+ATR 100 ug/L	22_17	F
+ATR 100 ug/L	22_2	M
+ATR 100 ug/L	22_20	M
+ATR 100 ug/L	22_21	F
+ATR 100 ug/L	22_22	F
+ATR 100 ug/L	22_23	F
+ATR 100 ug/L	22_24	M
+ATR 100 ug/L	22_25	F
+ATR 100 ug/L	22_27	F
+ATR 100 ug/L	22_28	F
+ATR 100 ug/L	22_29	F
+ATR 100 ug/L	22_3	F
+ATR 100 ug/L	22_31	M
+ATR 100 ug/L	22_32	F
+ATR 100 ug/L	22_33	M
+ATR 100 ug/L	22_34	M
+ATR 100 ug/L	22_35	F
+ATR 100 ug/L	22_4	M
+ATR 100 ug/L	22_5	F
+ATR 100 ug/L	22_7	M
+ATR 100 ug/L	22_8	M
+ATR 100 ug/L	22_9	F
+EE2 1 ng/L	23_1	M
+EE2 1 ng/L	23_10	F
+EE2 1 ng/L	23_13	M
+EE2 1 ng/L	23_14	F
+EE2 1 ng/L	23_15	M
+EE2 1 ng/L	23_18	M
+EE2 1 ng/L	23_2	F
+EE2 1 ng/L	23_21	M
+EE2 1 ng/L	23_22	F
+EE2 1 ng/L	23_23	M
+EE2 1 ng/L	23_24	F
+EE2 1 ng/L	23_25	M
+EE2 1 ng/L	23_26	F
+EE2 1 ng/L	23_27	M
+EE2 1 ng/L	23_28	F
+EE2 1 ng/L	23_29	M
+EE2 1 ng/L	23_3	F
+EE2 1 ng/L	23_30	F
+EE2 1 ng/L	23_31	F
+EE2 1 ng/L	23_32	F
+EE2 1 ng/L	23_33	F
+EE2 1 ng/L	23_34	M
+EE2 1 ng/L	23_35	M
+EE2 1 ng/L	23_4	F
+EE2 1 ng/L	23_5	F
+EE2 1 ng/L	23_6	M
+EE2 1 ng/L	23_7	M
+EE2 1 ng/L	23_8	M
+EE2 1 ng/L	23_9	F
+EE2 10 ng/L	24_1	F
+EE2 10 ng/L	24_10	F
+EE2 10 ng/L	24_15	F
+EE2 10 ng/L	24_2	F
+EE2 10 ng/L	24_20	F
+EE2 10 ng/L	24_21	F
+EE2 10 ng/L	24_22	F
+EE2 10 ng/L	24_23	F
+EE2 10 ng/L	24_24	F
+EE2 10 ng/L	24_25	F
+EE2 10 ng/L	24_26	F
+EE2 10 ng/L	24_27	F
+EE2 10 ng/L	24_28	F
+EE2 10 ng/L	24_29	F
+EE2 10 ng/L	24_3	F
+EE2 10 ng/L	24_30	F
+EE2 10 ng/L	24_31	F
+EE2 10 ng/L	24_32	F
+EE2 10 ng/L	24_33	F
+EE2 10 ng/L	24_34	F
+EE2 10 ng/L	24_35	F
+EE2 10 ng/L	24_4	F
+EE2 10 ng/L	24_5	F
+EE2 10 ng/L	24_7	M
+EE2 10 ng/L	24_8	F
+EE2 1 ng/L	3_1	F
+EE2 1 ng/L	3_12	F
+EE2 1 ng/L	3_14	M
+EE2 1 ng/L	3_17	M
+EE2 1 ng/L	3_2	F
+EE2 1 ng/L	3_20	F
+EE2 1 ng/L	3_22	M
+EE2 1 ng/L	3_23	F
+EE2 1 ng/L	3_25	F
+EE2 1 ng/L	3_26	M
+EE2 1 ng/L	3_27	M
+EE2 1 ng/L	3_28	M
+EE2 1 ng/L	3_29	M
+EE2 1 ng/L	3_3	F
+EE2 1 ng/L	3_30	M
+EE2 1 ng/L	3_31	M
+EE2 1 ng/L	3_32	M
+EE2 1 ng/L	3_4	M
+EE2 1 ng/L	3_5	F
+EE2 1 ng/L	3_7	M
+EE2 1 ng/L	3_9	M
+ATR 10 ug/L	4_1	F
+ATR 10 ug/L	4_10	F
+ATR 10 ug/L	4_13	F
+ATR 10 ug/L	4_15	F
+ATR 10 ug/L	4_18	F
+ATR 10 ug/L	4_2	F
+ATR 10 ug/L	4_22	M
+ATR 10 ug/L	4_25	F
+ATR 10 ug/L	4_26	M
+ATR 10 ug/L	4_27	M
+ATR 10 ug/L	4_28	M
+ATR 10 ug/L	4_29	M
+ATR 10 ug/L	4_3	F
+ATR 10 ug/L	4_30	M
+ATR 10 ug/L	4_31	M
+ATR 10 ug/L	4_32	F
+ATR 10 ug/L	4_34	F
+ATR 10 ug/L	4_35	M
+ATR 10 ug/L	4_4	F
+ATR 10 ug/L	4_5	M
+ATR 10 ug/L	4_6	M
+ATR 10 ug/L	4_8	M
+ATR 100 ug/L	5_1	M
+ATR 100 ug/L	5_10	F
+ATR 100 ug/L	5_11	F
+ATR 100 ug/L	5_12	M
+ATR 100 ug/L	5_13	M
+ATR 100 ug/L	5_15	F
+ATR 100 ug/L	5_16	M
+ATR 100 ug/L	5_18	F
+ATR 100 ug/L	5_19	M
+ATR 100 ug/L	5_2	F
+ATR 100 ug/L	5_20	M
+ATR 100 ug/L	5_21	F
+ATR 100 ug/L	5_22	F
+ATR 100 ug/L	5_23	M
+ATR 100 ug/L	5_24	M
+ATR 100 ug/L	5_25	M
+ATR 100 ug/L	5_26	F
+ATR 100 ug/L	5_27	F
+ATR 100 ug/L	5_28	M
+ATR 100 ug/L	5_29	F
+ATR 100 ug/L	5_3	M
+ATR 100 ug/L	5_30	F
+ATR 100 ug/L	5_31	F
+ATR 100 ug/L	5_33	M
+ATR 100 ug/L	5_34	M
+ATR 100 ug/L	5_35	F
+ATR 100 ug/L	5_4	F
+ATR 100 ug/L	5_5	M
+ATR 100 ug/L	5_6	M
+ATR 100 ug/L	5_7	M
+ATR 100 ug/L	5_8	M
+ATR 100 ug/L	5_9	F
+ATR 1 ug/L	6_1	M
+ATR 1 ug/L	6_10	M
+ATR 1 ug/L	6_11	F
+ATR 1 ug/L	6_12	F
+ATR 1 ug/L	6_13	F
+ATR 1 ug/L	6_14	M
+ATR 1 ug/L	6_15	M
+ATR 1 ug/L	6_2	M
+ATR 1 ug/L	6_20	M
+ATR 1 ug/L	6_22	M
+ATR 1 ug/L	6_23	M
+ATR 1 ug/L	6_25	F
+ATR 1 ug/L	6_26	M
+ATR 1 ug/L	6_27	M
+ATR 1 ug/L	6_29	F
+ATR 1 ug/L	6_3	F
+ATR 1 ug/L	6_30	M
+ATR 1 ug/L	6_31	M
+ATR 1 ug/L	6_32	F
+ATR 1 ug/L	6_34	F
+ATR 1 ug/L	6_35	M
+ATR 1 ug/L	6_4	F
+ATR 1 ug/L	6_5	M
+Solvent Control	7_1	F
+Solvent Control	7_10	F
+Solvent Control	7_11	M
+Solvent Control	7_12	F
+Solvent Control	7_13	M
+Solvent Control	7_15	M
+Solvent Control	7_18	M
+Solvent Control	7_19	M
+Solvent Control	7_2	M
+Solvent Control	7_20	F
+Solvent Control	7_21	F
+Solvent Control	7_22	M
+Solvent Control	7_23	F
+Solvent Control	7_24	M
+Solvent Control	7_25	M
+Solvent Control	7_26	F
+Solvent Control	7_27	F
+Solvent Control	7_29	M
+Solvent Control	7_3	M
+Solvent Control	7_30	F
+Solvent Control	7_31	F
+Solvent Control	7_32	F
+Solvent Control	7_33	F
+Solvent Control	7_34	F
+Solvent Control	7_35	F
+Solvent Control	7_4	F
+Solvent Control	7_5	F
+Solvent Control	7_6	M
+Solvent Control	7_9	F
+EE2 1 ng/L	8_1	F
+EE2 1 ng/L	8_12	M
+EE2 1 ng/L	8_15	M
+EE2 1 ng/L	8_16	F
+EE2 1 ng/L	8_17	F
+EE2 1 ng/L	8_18	F
+EE2 1 ng/L	8_2	F
+EE2 1 ng/L	8_21	F
+EE2 1 ng/L	8_22	M
+EE2 1 ng/L	8_23	M
+EE2 1 ng/L	8_24	M
+EE2 1 ng/L	8_25	M
+EE2 1 ng/L	8_26	F
+EE2 1 ng/L	8_27	F
+EE2 1 ng/L	8_28	F
+EE2 1 ng/L	8_29	F
+EE2 1 ng/L	8_3	F
+EE2 1 ng/L	8_30	F
+EE2 1 ng/L	8_31	M
+EE2 1 ng/L	8_32	M
+EE2 1 ng/L	8_33	M
+EE2 1 ng/L	8_34	M
+EE2 1 ng/L	8_35	F
+EE2 1 ng/L	8_4	M
+EE2 1 ng/L	8_5	M
+EE2 1 ng/L	8_8	M
+EE2 1 ng/L	8_9	M
+ATR 10 ug/L	9_1	M
+ATR 10 ug/L	9_11	M
+ATR 10 ug/L	9_12	M
+ATR 10 ug/L	9_14	M
+ATR 10 ug/L	9_15	M
+ATR 10 ug/L	9_16	F
+ATR 10 ug/L	9_17	M
+ATR 10 ug/L	9_2	M
+ATR 10 ug/L	9_20	F
+ATR 10 ug/L	9_21	M
+ATR 10 ug/L	9_27	M
+ATR 10 ug/L	9_29	M
+ATR 10 ug/L	9_3	F
+ATR 10 ug/L	9_32	F
+ATR 10 ug/L	9_33	M
+ATR 10 ug/L	9_4	M
+ATR 10 ug/L	9_5	M
+ATR 10 ug/L	9_6	F
+ATR 10 ug/L	9_7	M

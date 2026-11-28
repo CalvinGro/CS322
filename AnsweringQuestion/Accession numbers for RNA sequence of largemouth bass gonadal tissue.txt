@@ -1,0 +1,33 @@
+Treatment	Fish	Accession Number	NCBI GenBank Link
+Solvent Control	2_1	SAMN09808971	https://www.ncbi.nlm.nih.gov/biosample/SAMN09808971/
+Solvent Control	2_2	SAMN09808972	https://www.ncbi.nlm.nih.gov/biosample/SAMN09808972/
+Solvent Control	2_5	SAMN09808973	https://www.ncbi.nlm.nih.gov/biosample/SAMN09808973/
+Solvent Control	7_3	SAMN09808974	https://www.ncbi.nlm.nih.gov/biosample/SAMN09808974/
+EE2 1 ng/L	13_3	SAMN09808975	https://www.ncbi.nlm.nih.gov/biosample/SAMN09808975/
+EE2 1 ng/L	13_4	SAMN09808976	https://www.ncbi.nlm.nih.gov/biosample/SAMN09808976
+EE2 1 ng/L	13_5	SAMN09808977	https://www.ncbi.nlm.nih.gov/biosample/SAMN09808977/
+EE2 1 ng/L	23_1	SAMN09808978	https://www.ncbi.nlm.nih.gov/biosample/SAMN09808978/
+ATR 1 ug/L	12_2	SAMN09808979	https://www.ncbi.nlm.nih.gov/biosample/SAMN09808979/
+ATR 1 ug/L	12_5	SAMN09808980	https://www.ncbi.nlm.nih.gov/biosample/SAMN09808980/
+ATR 1 ug/L	19_2	SAMN09808981	https://www.ncbi.nlm.nih.gov/biosample/SAMN09808981/
+ATR 1 ug/L	19_4	SAMN09808982	https://www.ncbi.nlm.nih.gov/biosample/SAMN09808982/
+ATR 100 ug/L	5_5	SAMN09808983	https://www.ncbi.nlm.nih.gov/biosample/SAMN09808983/
+ATR 100 ug/L	10_3	SAMN09808984	https://www.ncbi.nlm.nih.gov/biosample/SAMN09808984/
+ATR 100 ug/L	17_4	SAMN09808985	https://www.ncbi.nlm.nih.gov/biosample/SAMN09808985/
+ATR 100 ug/L	22_2	SAMN09808986	https://www.ncbi.nlm.nih.gov/biosample/SAMN09808986/
+Solvent Control	7_1	SAMN09808987	https://www.ncbi.nlm.nih.gov/biosample/SAMN09808987/
+Solvent Control	7_5	SAMN09808988	https://www.ncbi.nlm.nih.gov/biosample/SAMN09808988/
+Solvent Control	20_2	SAMN09808989	https://www.ncbi.nlm.nih.gov/biosample/SAMN09808989/
+Solvent Control	20_5	SAMN09808990	https://www.ncbi.nlm.nih.gov/biosample/SAMN09808990/
+EE2 1 ng/L	3_5	SAMN09808991	https://www.ncbi.nlm.nih.gov/biosample/SAMN09808991/
+EE2 1 ng/L	8_1	SAMN09808992	https://www.ncbi.nlm.nih.gov/biosample/SAMN09808992/
+EE2 1 ng/L	23_2	SAMN09808993	https://www.ncbi.nlm.nih.gov/biosample/SAMN09808993/
+EE2 1 ng/L	23_3	SAMN09808994	https://www.ncbi.nlm.nih.gov/biosample/SAMN09808994/
+ATR 1 ug/L	6_3	SAMN09808995	https://www.ncbi.nlm.nih.gov/biosample/SAMN09808995/
+ATR 1 ug/L	6_4	SAMN09808996	https://www.ncbi.nlm.nih.gov/biosample/SAMN09808996/
+ATR 1 ug/L	14_3	SAMN09808997	https://www.ncbi.nlm.nih.gov/biosample/SAMN09808997/
+ATR 1 ug/L	19_3	SAMN09808998	https://www.ncbi.nlm.nih.gov/biosample/SAMN09808998/
+ATR 100 ug/L	5_2	SAMN09808999	https://www.ncbi.nlm.nih.gov/biosample/SAMN09808999/
+ATR 100 ug/L	10_4	SAMN09809000	https://www.ncbi.nlm.nih.gov/biosample/SAMN09809000/
+ATR 100 ug/L	17_2	SAMN09809001	https://www.ncbi.nlm.nih.gov/biosample/SAMN09809001/
+ATR 100 ug/L	22_5	SAMN09809002	https://www.ncbi.nlm.nih.gov/biosample/SAMN09809002/
